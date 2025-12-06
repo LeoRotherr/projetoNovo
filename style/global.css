@@ -1,3 +1,10 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
 :root{
     --font-family: 'Nunito', sans-serif;
     --text: 400 1rem/1.5 var(--font-family);
@@ -14,4 +21,18 @@
     --stroke-default: #d6d3d1;
     --stroke-highlight: #f3541c;
     --semantic-error: #dc2626;
+}
+
+body{
+    overflow: hidden;
+    font: var(--text);
+    color: var(--text-secundary);
+}
+
+h1,h2{
+    color: var(--text-prymary);
+}
+img{
+    max-width: 100%;
+    height: auto;
 }
