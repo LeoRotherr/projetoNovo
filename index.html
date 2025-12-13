@@ -22,6 +22,45 @@
                 <div>
                     <h1>Formulário de matrícula</h1>
                     <p>Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.</p>
+
+                    <form method="post" enctype="multipart/form-data">
+                        <fieldset class="child-info">
+                            <legend>Informação da criança</legend>
+                            <label for="fullname">Nome Completo</label>
+                            <input 
+                            type="text"
+                            id="fullname"
+                            placeholder="Qual nome da criança">
+                            <div>
+                                <label for="">data de nascimento</label>
+                                <input type="date" id="birth" lang="pt-br">
+                            </div>
+
+                            <div class="select-wrapper">
+                                <label for="gender">sexo</label>
+                                <select name="gender" id="gender">
+                                    <option value="female">Feminino</option>
+                                    <option value="male">Masculino</option>
+                                    <option value="ND">Prefiro não responder</option>
+                                </select>
+                            </div>
+
+                            <div class="textarea-wrapper">
+                                <label for="medical-info">Informações medicas</label>
+                                <textarea name="medical-info" id="medical-info"
+                                cols="30" rows="10"
+                                placeholder="Alguma informação médica que devemos saber? (alergias, medicações, etc.)"></textarea>
+                            </div>
+                            
+                            <div class="droparea-wrapper">
+                                <input type="file" id="birth-file">
+                                <img src="assets/icons/cloud-upload.svg" alt="">
+                                <p>Clique para <br>
+                                selecionar os arquivos</p>
+                            </div>
+
+                        </fieldset>
+                    </form>
                 </div>
                 
             </div>
